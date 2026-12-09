@@ -85,6 +85,24 @@
     #raschet-kvartiry-65-m2 { scroll-margin-top: calc(var(--header-h) + 1rem); }
     .apartment-cost-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 22px); margin: 0 0 24px; }
     .apartment-cost-photo { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .apartment-cost-photo__visual { position: relative; }
+    .apartment-cost-photo__callout {
+      position: absolute;
+      inset-block-start: var(--callout-y);
+      inset-inline-start: var(--callout-x);
+      display: grid;
+      gap: 2px;
+      padding: 6px 9px;
+      border-radius: 6px;
+      background: rgba(26, 22, 19, 0.94);
+      color: #fff;
+      font-size: clamp(11px, 2.8vw, 13px);
+      font-weight: 500;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+    .apartment-cost-photo__callout--end { inset-inline: auto var(--callout-x); }
+    .apartment-cost-photo__amount { font-size: 1.13em; font-weight: 650; }
     .apartment-cost-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #ebe7e1; }
     .apartment-cost-photo--portrait img { object-fit: contain; }
     .apartment-cost-photo figcaption { padding: clamp(15px, 2vw, 20px); }
@@ -130,7 +148,11 @@
       <h3>Фотографии квартиры и цены на позиции</h3>
       <div class="apartment-cost-photos">
         <figure class="apartment-cost-photo">
-          <img src="/assets/projects/modern-one-bedroom-apartment/02-living-dining.webp" alt="Гостиная с жёлтым диваном, журнальным столиком и тумбой под ТВ" width="1400" height="933" loading="lazy" decoding="async">
+          <div class="apartment-cost-photo__visual">
+            <img src="/assets/projects/modern-one-bedroom-apartment/02-living-dining.webp" alt="Гостиная с жёлтым диваном, журнальным столиком и тумбой под ТВ" width="1400" height="933" loading="lazy" decoding="async">
+            <span class="apartment-cost-photo__callout" style="--callout-x: 6%; --callout-y: 59%;" aria-hidden="true">Журнальный столик<span class="apartment-cost-photo__amount">373&nbsp;$</span></span>
+            <span class="apartment-cost-photo__callout apartment-cost-photo__callout--end" style="--callout-x: 4%; --callout-y: 78%;" aria-hidden="true">Диван 3,2 м<span class="apartment-cost-photo__amount">1&nbsp;267&nbsp;$</span></span>
+          </div>
           <figcaption>
             <h4>Гостиная</h4>
             <ul>
@@ -144,7 +166,11 @@
           </figcaption>
         </figure>
         <figure class="apartment-cost-photo">
-          <img src="/assets/projects/modern-one-bedroom-apartment/05-dining.webp" alt="Обеденный стол, серые и оранжевые стулья и подвесной светильник" width="1292" height="1218" loading="lazy" decoding="async">
+          <div class="apartment-cost-photo__visual">
+            <img src="/assets/projects/modern-one-bedroom-apartment/05-dining.webp" alt="Обеденный стол, серые и оранжевые стулья и подвесной светильник" width="1292" height="1218" loading="lazy" decoding="async">
+            <span class="apartment-cost-photo__callout" style="--callout-x: 5%; --callout-y: 40%;" aria-hidden="true">Обеденный стол<span class="apartment-cost-photo__amount">745&nbsp;$</span></span>
+            <span class="apartment-cost-photo__callout apartment-cost-photo__callout--end" style="--callout-x: 4%; --callout-y: 77%;" aria-hidden="true">Серый стул<span class="apartment-cost-photo__amount">298&nbsp;$</span></span>
+          </div>
           <figcaption>
             <h4>Обеденная зона</h4>
             <ul>
@@ -156,7 +182,11 @@
           </figcaption>
         </figure>
         <figure class="apartment-cost-photo">
-          <img src="/assets/projects/modern-one-bedroom-apartment/03-bedroom.webp" alt="Кровать, прикроватная тумба и торшер в спальне" width="1313" height="1198" loading="lazy" decoding="async">
+          <div class="apartment-cost-photo__visual">
+            <img src="/assets/projects/modern-one-bedroom-apartment/03-bedroom.webp" alt="Кровать, прикроватная тумба и торшер в спальне" width="1313" height="1198" loading="lazy" decoding="async">
+            <span class="apartment-cost-photo__callout" style="--callout-x: 4%; --callout-y: 37%;" aria-hidden="true">Торшер<span class="apartment-cost-photo__amount">566&nbsp;$</span></span>
+            <span class="apartment-cost-photo__callout apartment-cost-photo__callout--end" style="--callout-x: 10%; --callout-y: 72%;" aria-hidden="true">Кровать<span class="apartment-cost-photo__amount">671&nbsp;$</span></span>
+          </div>
           <figcaption>
             <h4>Спальня</h4>
             <ul>
