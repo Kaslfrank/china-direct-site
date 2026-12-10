@@ -2,6 +2,16 @@
   "postsPerPage": 6,
   "articles": [
     {
+      "slug": "stoimost-dostavki-mebeli-iz-kitaya-v-moskvu",
+      "title": "Сколько стоит доставка мебели из Китая в Москву",
+      "excerpt": "Разбор реальной поставки: 8 500 $ до склада в Москве, около 26,6 м³ и 23 дня в пути. Что вошло в сумму и какие данные нужны для расчёта.",
+      "category": "Логистика",
+      "date": "2026-12-10",
+      "dateFormatted": "10 декабря 2026",
+      "image": "/assets/projects/modern-one-bedroom-apartment/02-living-dining.webp",
+      "imageAlt": "Гостиная и обеденная зона московской квартиры, для которой доставили мебель из Китая"
+    },
+    {
       "slug": "interior-completion-and-furniture-supply-from-china",
       "title": "Подбор материалов и мебели в Китае по дизайн-проекту",
       "excerpt": "Как мы подбираем ткани, кожу, дерево, камень и фурнитуру, сравниваем реальные образцы и согласовываем палитру с дизайнером.",
@@ -14,12 +24,12 @@
     {
       "slug": "stoimost-komplektacii-kvartiry-mebelyu-iz-kitaya",
       "title": "Сколько стоит комплектация квартиры мебелью из Китая",
-      "excerpt": "Из чего складывается бюджет: мебель, индивидуальное производство, проверка качества, упаковка, доставка и таможенное оформление.",
+      "excerpt": "Реальный бюджет квартиры 65 м² в Москве: цены на мебель и оснащение, фотографии и итог с доставкой до склада.",
       "category": "Стоимость",
       "date": "2026-09-24",
       "dateFormatted": "24 сентября 2026",
-      "image": "/assets/blog/apartment-furnishing-cost.webp",
-      "imageAlt": "Интерьер квартиры, укомплектованной мебелью из Китая"
+      "image": "/assets/projects/modern-one-bedroom-apartment/01-living-room.webp",
+      "imageAlt": "Гостиная с жёлтым диваном в квартире 65 м² в Москве"
     },
     {
       "slug": "interior-completion-from-china",
@@ -53,4 +63,3 @@
     }
   ]
 }
-
